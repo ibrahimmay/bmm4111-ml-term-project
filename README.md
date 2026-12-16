@@ -10,7 +10,7 @@ Balıkesir Üniversitesi Bilgisayar Mühendisliği Bölümü dönem projesi. Ayn
 
 ## Veri kaynağı
 
-**Online Shoppers Purchasing Intention Dataset**, [UCI Machine Learning Repository](https://doi.org/10.24432/C5F88Q). Veri seti 12.330 oturum ve 18 sütun içerir. UCI sayfasından indirilen `online_shoppers_intention.csv` dosyasını notebook ile aynı klasöre koyun.
+**Online Shoppers Purchasing Intention Dataset**, Kaggle. Veri seti 12.330 oturum ve 18 sütun içerir. Kaggle’dan indirilen `online_shoppers_intention.csv` dosyasını notebook ile aynı klasöre koyun.
 
 ## Gerekli dosyalar
 
@@ -19,7 +19,7 @@ Balıkesir Üniversitesi Bilgisayar Mühendisliği Bölümü dönem projesi. Ayn
 | `BMM4111_ML_Project.ipynb` | Veri incelemesi, model deneyleri, sonuç tabloları ve grafikler. |
 | `online_shoppers_intention.csv` | Notebook’un okuduğu kaynak veri. |
 
-Notebook ve CSV henüz GitHub’ın `main` dalında bulunmuyor. Bu dalı klonladıktan sonra notebook’un yerel kopyasını ve UCI’dan indirilen CSV’yi depo köküne ekleyin.
+Notebook ve CSV henüz GitHub’ın `main` dalında bulunmuyor. Bu dalı klonladıktan sonra notebook’un yerel kopyasını ve Kaggle’dan indirilen CSV’yi depo köküne ekleyin.
 
 ## Kurulum ve çalıştırma
 
